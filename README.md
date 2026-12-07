@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=290&color=0:0f0c29,100:302b63&text=STUDENT%20GRADE%20MANAGER&fontColor=F7C948&fontSize=50&fontAlignY=36&animation=twinkling&desc=A%20JAVA%20OOP%20MOTION%20PICTURE&descSize=20&descAlignY=56" alt="Student Grade Manager - a Java OOP motion picture" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0f0c29,100:302b63&text=STUDENT%20GRADE%20MANAGER&fontColor=F7C948&fontSize=52&fontAlignY=36&animation=twinkling&desc=A%20JAVA%20OOP%20MOTION%20PICTURE&descSize=22&descAlignY=57" alt="Student Grade Manager - a Java OOP motion picture" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=900&pause=700&color=FF3B30&background=0f0c29&center=true&vCenter=true&width=260&height=40&lines=%E2%97%8F+NOW+PLAYING;%E2%97%8B+NOW+PLAYING;%E2%97%8F+NOW+PLAYING;%E2%97%8B+NOW+PLAYING" alt="Now playing sign" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=1200&color=F7C948&background=0f0c29&center=true&vCenter=true&width=820&height=70&lines=In+a+world+where+grades+can+change...;one+class+protects+every+student.;ENCAPSULATION+IS+COMING.;Now+showing+in+your+terminal." alt="Trailer voice-over" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=1200&color=F7C948&background=0f0c29&center=true&vCenter=true&width=860&height=70&lines=In+a+world+where+grades+can+change...;one+class+protects+every+student.;two+students.+one+plot+twist.;ENCAPSULATION+IS+COMING.;Now+showing+in+your+terminal." alt="Trailer voice-over" />
 </a>
 
 <br/><br/>
@@ -17,10 +19,15 @@
 
 <br/>
 
+<img src="https://skillicons.dev/icons?i=java,idea,vscode,git,github,md&theme=dark" alt="Tech stack" />
+
+<br/><br/>
+
 <a href="#trailer">🎞️ Trailer</a> •
 <a href="#cast">🎭 Cast</a> •
 <a href="#plot">📜 Plot</a> •
 <a href="#scenes">🏅 Scenes</a> •
+<a href="#numbers">📊 Numbers</a> •
 <a href="#behind-the-scenes">🎥 Behind the Scenes</a> •
 <a href="#premiere">🍿 Premiere</a> •
 <a href="#reviews">⭐ Reviews</a> •
@@ -31,25 +38,72 @@
 
 <br/>
 
+> [!NOTE]
 > 🎬 **Synopsis —** Two students. One class. A handful of grades that refuse to stay the same.
 > *Student Grade Manager* is a small Java project that models a student, updates their grade, decides who passes, and hands out the final letter, all while keeping the data safely locked behind **encapsulation**.
 
 <br/>
 
+<!-- ═══════════════════════ ACT I ═══════════════════════ -->
 <a id="trailer"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:ff512f,100:dd2476&text=ACT%20I%20%7C%20THE%20TRAILER&fontColor=ffffff&fontSize=36&fontAlignY=38&animation=twinkling&section=header" alt="Act I - The Trailer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+01+-+INT.+TERMINAL+-+NIGHT" alt="Scene 01" />
 
 *Press play. The program runs itself. (Condensed trailer cut.)*
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=1200&pause=500&color=7EE787&background=0D1117&multiline=true&repeat=true&width=640&height=380&lines=%24+javac+Main.java+Student.java;%24+java+Main;Student+Name%3A+Ali;Student+ID%3A+101;Grade%3A+75.0;Upgraded+Grade+Of+Ali+is%3A+60.0;Upgraded+Grade+Of+Sara+is%3A+11.0;Ali+Passed;Sara+Failed;Ali+D;Sara+F" alt="Animated terminal showing the program output" />
 </div>
 
+### 🎮 Pick your hero
+
+Click a character to follow their storyline through the program.
+
+<details>
+<summary>👨‍🎓 <b>Follow Ali</b> — <i>The Hopeful</i></summary>
+
 <br/>
 
+```text
+Student Name: Ali
+Student ID: 101
+Grade: 75.0          ← enrolled with a solid 75
+Upgraded Grade Of Ali is: 60.0   ← plot twist
+Ali Passed           ← 60 is exactly the pass mark
+Ali D                ← final letter
+```
+
+🎬 **Ending:** a narrow escape. Ali survives on the very edge of the passing line.
+
+</details>
+
+<details>
+<summary>👩‍🎓 <b>Follow Sara</b> — <i>The Underdog</i></summary>
+
+<br/>
+
+```text
+Student Name: Sara
+Student ID: 102
+Grade: 45.0          ← enrolled already below the line
+Upgraded Grade Of Sara is: 11.0  ← plot twist
+Sara Failed          ← below 60
+Sara F               ← final letter
+```
+
+🎬 **Ending:** a tragic fall. Sara is promised a comeback in the sequel.
+
+</details>
+
+<br/>
+
+<!-- ═══════════════════════ ACT II ═══════════════════════ -->
 <a id="cast"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:4e54c8,100:8f94fb&text=ACT%20II%20%7C%20THE%20CAST&fontColor=ffffff&fontSize=36&fontAlignY=38&animation=twinkling&section=header" alt="Act II - The Cast" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+02+-+INT.+CLASSROOM+-+DAY" alt="Scene 02" />
 
 *Meet the characters who make the story happen.*
 
@@ -87,11 +141,36 @@ classDiagram
     Main ..> Student : creates and uses
 ```
 
+### 🧠 The hero's mind map
+
+```mermaid
+mindmap
+  root((Student Grade Manager))
+    Encapsulation
+      private fields
+      getters
+      setters
+    Behaviour
+      displayInfo
+      updateGrade
+      isPassed
+      getGradeLetter
+    Logic
+      if else chain
+      pass mark 60
+    Modern Java
+      void main
+      no class boilerplate
+```
+
 <br/>
 
+<!-- ═══════════════════════ ACT III ═══════════════════════ -->
 <a id="plot"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:11998e,100:38ef7d&text=ACT%20III%20%7C%20THE%20PLOT&fontColor=ffffff&fontSize=36&fontAlignY=38&animation=twinkling&section=header" alt="Act III - The Plot" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+03+-+EXT.+THE+JVM+-+CONTINUOUS" alt="Scene 03" />
 
 *⚠️ Spoiler alert: somebody fails.*
 </div>
@@ -137,6 +216,22 @@ sequenceDiagram
     S-->>M: Sara F
 ```
 
+### 🕰️ One run, from start to finish
+
+```mermaid
+timeline
+    title Production timeline of one run
+    section Pre-production
+        Compile : javac builds Main and Student
+    section Shooting
+        Scene 1 : Two students are created
+        Scene 2 : Info is displayed
+        Scene 3 : Grades are updated
+    section Post-production
+        Scene 4 : Pass or fail is decided
+        Scene 5 : Final letters are printed
+```
+
 ### 🎭 Emotional journeys
 
 ```mermaid
@@ -167,9 +262,12 @@ journey
 
 <br/>
 
+<!-- ═══════════════════════ ACT IV ═══════════════════════ -->
 <a id="scenes"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:f7971e,100:ffd200&text=ACT%20IV%20%7C%20THE%20SCENES&fontColor=24243e&fontSize=36&fontAlignY=38&animation=twinkling&section=header" alt="Act IV - The Scenes" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+04+-+INT.+GRADING+OFFICE+-+DAY" alt="Scene 04" />
 
 *Every grade gets its own scene. Here is the rulebook.*
 
@@ -208,11 +306,73 @@ flowchart TD
     style LF fill:#da3633,color:#fff,stroke:none
 ```
 
+### 🧪 Edge cases (the stunt double test)
+
+What happens right on the boundaries? Every comparison uses `>=`, so the lower edge of a range always belongs to the higher letter.
+
+| Grade | Letter | `isPassed()` |
+|:-:|:-:|:-:|
+| `100` | **A** | ✅ Passed |
+| `90` | **A** | ✅ Passed |
+| `89.9` | **B** | ✅ Passed |
+| `80` | **B** | ✅ Passed |
+| `79.9` | **C** | ✅ Passed |
+| `70` | **C** | ✅ Passed |
+| `69.9` | **D** | ✅ Passed |
+| `60` | **D** | ✅ Passed |
+| `59.9` | **F** | ❌ Failed |
+| `0` | **F** | ❌ Failed |
+
 <br/>
 
+<!-- ═══════════════════════ ACT V ═══════════════════════ -->
+<a id="numbers"></a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:fc5c7d,100:6a82fb&text=ACT%20V%20%7C%20THE%20NUMBERS&fontColor=ffffff&fontSize=36&fontAlignY=38&animation=twinkling&section=header" alt="Act V - The Numbers" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+05+-+INT.+CONTROL+ROOM+-+NIGHT" alt="Scene 05" />
+
+*The box office report is in.* 💰
+
+![Classes](https://img.shields.io/badge/CLASSES-2-0969da?style=for-the-badge)
+![Objects](https://img.shields.io/badge/OBJECTS-2-8A2BE2?style=for-the-badge)
+![Methods](https://img.shields.io/badge/METHODS-10-ED8B00?style=for-the-badge)
+![Pass rate](https://img.shields.io/badge/PASS%20RATE-50%25-2ea44f?style=for-the-badge)
+![Average](https://img.shields.io/badge/AVG%20FINAL%20GRADE-35.5-da3633?style=for-the-badge)
+
+</div>
+
+### 📉 The plot twist, in numbers
+
+Two lines fall from the starting grade to the updated one: the upper line is Ali (75 → 60), the lower line is Sara (45 → 11), and the flat line is the pass mark (60).
+
+```mermaid
+xychart-beta
+    title "Grades before and after the plot twist"
+    x-axis [Start, Updated]
+    y-axis "Grade" 0 --> 100
+    line [75, 60]
+    line [45, 11]
+    line [60, 60]
+```
+
+### 🥧 Anatomy of the hero
+
+```mermaid
+pie showData
+    title The 10 methods of Student
+    "Getters and setters" : 6
+    "Behaviour methods" : 4
+```
+
+<br/>
+
+<!-- ═══════════════════════ ACT VI ═══════════════════════ -->
 <a id="behind-the-scenes"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:00c6ff,100:0072ff&text=ACT%20V%20%7C%20BEHIND%20THE%20SCENES&fontColor=ffffff&fontSize=34&fontAlignY=38&animation=twinkling&section=header" alt="Act V - Behind the Scenes" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:00c6ff,100:0072ff&text=ACT%20VI%20%7C%20BEHIND%20THE%20SCENES&fontColor=ffffff&fontSize=34&fontAlignY=38&animation=twinkling&section=header" alt="Act VI - Behind the Scenes" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+06+-+INT.+EDITING+ROOM+-+LATE" alt="Scene 06" />
 
 *How the magic was made.*
 </div>
@@ -357,11 +517,62 @@ void main() {
 | 🧵 **String building** | Formatted output with `+` concatenation |
 | 🆕 **Modern Java** | Instance `void main()` without class boilerplate |
 
+### 🎙️ Director's commentary
+
+<details>
+<summary>❓ <b>Why is <code>main</code> written as <code>void main()</code> with no class?</b></summary>
+
 <br/>
 
+That is a *compact source file* with an *instance main method*. The file `Main.java` implicitly gets a class called `Main`, so the boilerplate disappears. It is standard from **JDK 25** (JEP 512) and a preview feature in JDK 21 – 24.
+
+</details>
+
+<details>
+<summary>❓ <b>Why is the grade a <code>double</code> and not an <code>int</code>?</b></summary>
+
+<br/>
+
+A `double` allows grades such as `87.5`. The student ID never needs decimals, so it stays an `int`.
+
+</details>
+
+<details>
+<summary>❓ <b>Why do the methods call <code>getName()</code> instead of using <code>name</code> directly?</b></summary>
+
+<br/>
+
+It keeps a single access point. If validation or logging is added to a getter later, every method benefits automatically.
+
+</details>
+
+<details>
+<summary>❓ <b>Why does <code>isPassed()</code> return a <code>String</code> and not a <code>boolean</code>?</b></summary>
+
+<br/>
+
+Because it is ready to print in this demo. A `boolean` would be more reusable, which makes it a good candidate for the sequel.
+
+</details>
+
+<details>
+<summary>🎞️ <b>Deleted scenes and bloopers</b></summary>
+
+<br/>
+
+- 🎭 `updateGrade()` says **"Upgraded"** even when the grade goes down (Ali: 75 → 60). Technically it is an *update*, but the director liked the drama.
+- 🛡️ `setGrade(-50)` is accepted without a single complaint. Grades are not validated yet.
+
+</details>
+
+<br/>
+
+<!-- ═══════════════════════ ACT VII ═══════════════════════ -->
 <a id="premiere"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:ee0979,100:ff6a00&text=ACT%20VI%20%7C%20PREMIERE%20NIGHT&fontColor=ffffff&fontSize=34&fontAlignY=38&animation=twinkling&section=header" alt="Act VI - Premiere Night" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:ee0979,100:ff6a00&text=ACT%20VII%20%7C%20PREMIERE%20NIGHT&fontColor=ffffff&fontSize=34&fontAlignY=38&animation=twinkling&section=header" alt="Act VII - Premiere Night" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+07+-+INT.+CINEMA+-+EVENING" alt="Scene 07" />
 
 *Grab your popcorn. Here is how to watch it on your own machine.* 🍿
 </div>
@@ -393,6 +604,9 @@ javac Main.java Student.java
 # 3️⃣ Roll!
 java Main
 ```
+
+> [!TIP]
+> **Fast lane (JDK 25):** skip the compile step and launch straight from source with `java Main.java`.
 
 <details>
 <summary>⚙️ <b>Using JDK 21 – 24?</b> Click for the preview flags</summary>
@@ -431,9 +645,12 @@ Sara F
 
 <br/>
 
+<!-- ═══════════════════════ ACT VIII ═══════════════════════ -->
 <a id="reviews"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:8e2de2,100:4a00e0&text=ACT%20VII%20%7C%20THE%20REVIEWS&fontColor=ffffff&fontSize=34&fontAlignY=38&animation=twinkling&section=header" alt="Act VII - The Reviews" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:8e2de2,100:4a00e0&text=ACT%20VIII%20%7C%20THE%20REVIEWS&fontColor=ffffff&fontSize=34&fontAlignY=38&animation=twinkling&section=header" alt="Act VIII - The Reviews" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+08+-+INT.+CRITICS+LOUNGE+-+DAY" alt="Scene 08" />
 
 *What the (entirely fictional) critics are saying.*
 
@@ -441,28 +658,26 @@ Sara F
 |:-:|:-:|---|
 | 👨‍🎓 **Ali** | ⭐⭐☆☆☆ | *"A narrow escape. Barely cleared the passing mark."* — The Grade Gazette |
 | 👩‍🎓 **Sara** | ⭐☆☆☆☆ | *"A dramatic fall from 45 to 11. We expect a comeback in the sequel."* — Cinema Compile |
-
-### 💰 Box office
-
-| 📊 Stat | 🎬 Result |
-|:-:|:-:|
-| Classes | `2` |
-| Objects created | `2` |
-| Methods in `Student` | `10` + constructor |
-| Pass rate | `50%` (1 of 2) |
-| Average final grade | `35.5` |
+| 🦸 **Student** | ⭐⭐⭐⭐⭐ | *"Clean, encapsulated and a joy to read. The real star of the picture."* — The Daily Compile |
 
 </div>
 
 <br/>
 
+<!-- ═══════════════════════ ACT IX ═══════════════════════ -->
 <a id="sequel"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0f2027,100:2c5364&text=ACT%20VIII%20%7C%20THE%20SEQUEL&fontColor=F7C948&fontSize=34&fontAlignY=38&animation=twinkling&section=header" alt="Act VIII - The Sequel" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0f2027,100:2c5364&text=ACT%20IX%20%7C%20THE%20SEQUEL&fontColor=F7C948&fontSize=34&fontAlignY=38&animation=twinkling&section=header" alt="Act IX - The Sequel" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&repeat=false&color=C9D1D9&background=0D1117&center=true&vCenter=true&width=440&height=40&lines=SCENE+09+-+EXT.+THE+FUTURE+-+DAWN" alt="Scene 09" />
 
 ### 🔮 STUDENT GRADE MANAGER 2: *THE COLLECTION STRIKES BACK*
 
 *Coming soon to a terminal near you.*
+
+![Progress](https://img.shields.io/badge/SEQUEL%20PROGRESS-22%25-f7971e?style=for-the-badge)
+
+`██░░░░░░░░` &nbsp; **2 of 9 scenes shot**
 </div>
 
 - [x] 🎬 Student class with encapsulation
@@ -475,8 +690,29 @@ Sara F
 - [ ] 🔤 Replace the letter `String` with an `enum`
 - [ ] 🧪 Add JUnit tests
 
+### 📅 Tentative production schedule
+
+```mermaid
+gantt
+    title Sequel production schedule
+    dateFormat YYYY-MM-DD
+    axisFormat %b %d
+    section Hardening
+    Validate grade range      :a1, 2026-12-10, 3d
+    Override toString         :a2, after a1, 2d
+    section Collection
+    ArrayList of students     :b1, after a2, 4d
+    Class statistics          :b2, after b1, 4d
+    section Interaction
+    Scanner input             :c1, after b2, 3d
+    Enum for letters          :c2, after c1, 2d
+    section Quality
+    JUnit tests               :d1, after c2, 5d
+```
+
 <br/>
 
+<!-- ═══════════════════════ CREDITS ═══════════════════════ -->
 <a id="credits"></a>
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:ffd200,100:f7971e&text=ROLL%20CREDITS&fontColor=24243e&fontSize=40&fontAlignY=38&animation=twinkling&section=header" alt="Roll credits" />
@@ -527,7 +763,7 @@ public void setGrade(double grade) {
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=1200&color=F7C948&background=0f0c29&center=true&vCenter=true&width=620&height=70&lines=THANKS+FOR+WATCHING;SEE+YOU+IN+THE+SEQUEL;%E2%AD%90+STAR+THIS+REPO+IF+YOU+ENJOYED+IT" alt="Closing message" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=1200&color=F7C948&background=0f0c29&center=true&vCenter=true&width=640&height=70&lines=THANKS+FOR+WATCHING;SEE+YOU+IN+THE+SEQUEL;%E2%AD%90+STAR+THIS+REPO+IF+YOU+ENJOYED+IT" alt="Closing message" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:302b63,100:0f0c29&text=THE%20END&fontColor=F7C948&fontSize=48&fontAlignY=62&animation=twinkling&section=footer" alt="The end" />
 
