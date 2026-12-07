@@ -116,13 +116,13 @@ Student-Grade-Management/
 **Step 1:** Clone the repository.
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/XalidShikhverdiyev/ClassWork2.git
 ```
 
 **Step 2:** Navigate to the project directory.
 
 ```bash
-cd Student-Grade-Management
+cd ClassWork2
 ```
 
 **Step 3:** Compile the Java files.
