@@ -719,15 +719,15 @@ gantt
 
 | 🎬 Role | 👤 Name |
 |:-:|:-:|
-| **Directed by** | [Your Name](https://github.com/YOUR_USERNAME) |
-| **Written by** | [Your Name](https://github.com/YOUR_USERNAME) |
+| **Directed by** | [Your Name](https://github.com/XalidShikhverdiyev/ClassWork2.git) |
+| **Written by** | [Your Name](https://github.com/XalidShikhverdiyev) |
 | **Starring** | `Ali`, `Sara` and `Student` |
 | **Music by** | `System.out.println()` |
 | **Special thanks** | Coffee ☕ and the JVM |
 
 <br/>
 
-![Audience](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=AUDIENCE&color=F7C948&style=for-the-badge)
+![Audience](https://komarev.com/ghpvc/?username=XalidShikhverdiyev&label=AUDIENCE&color=F7C948&style=for-the-badge)
 
 </div>
 
